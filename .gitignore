@@ -1,0 +1,19 @@
+# Hardware reports
+*.txt
+my_hardware_*.txt
+hardware_reports/
+
+# Logs
+*.log
+*.out
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
